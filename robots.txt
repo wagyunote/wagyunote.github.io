@@ -1,4 +1,2 @@
 User-agent: *
-Allow: /
-
-Sitemap: https://wagyunote.github.io/sitemap.xml
+Disallow: /
